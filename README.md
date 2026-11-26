@@ -1,6 +1,6 @@
 # Why T5 keeps its OFF responses when its inputs are silenced in the FlyVis models
 
-Code and results for the later study (Section 5) of the preprint *Silencing in the FlyVis models matches fly experiments for Mi1 and Mi9, and the OFF-pathway mismatch depends largely on the measurement*, by Richard Jeevash (link to be added when it is posted).
+Code and results for the later study (Section 5) of the preprint *Silencing in the FlyVis models matches fly experiments for Mi1 and Mi9, and the OFF-pathway mismatch depends largely on the measurement*, by Richard Jeevash. The study is Chapter 9 of the thesis [*What activation patching shows*](https://doi.org/10.5281/zenodo.24555440), which is the version to read and cite.
 
 This repository holds the code, study records and saved outputs of the later study (Section 5) behind it; the saved
 outputs and the frozen protocols are attached to its v1.0 release (see [Release files](#release-files)). Every
@@ -194,7 +194,7 @@ As the preprint states:
 
 ## Citation
 
-Please cite the preprint (the link will be added here when it is posted) and, for the code and results, this
+Please cite the thesis *What activation patching shows* (Chapter 9, [doi:10.5281/zenodo.24555440](https://doi.org/10.5281/zenodo.24555440)) and, for the code and results, this
 repository; [CITATION.cff](CITATION.cff) has the details.
 
 ```bibtex
